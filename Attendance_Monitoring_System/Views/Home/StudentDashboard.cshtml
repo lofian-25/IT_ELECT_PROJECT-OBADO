@@ -1,0 +1,26 @@
+﻿@model IEnumerable<AttendanceSystem.Models.Attendance>
+@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<h3 class="text-center text-primary mb-4">Welcome, @ViewBag.StudentName!</h3>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-info">
+        <tr>
+            <th>Subject</th>
+            <th>Date</th>
+            <th>Time In</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@(item.Subject?.SubjectName ?? "—")</td>
+                <td>@item.Date.ToShortDateString()</td>
+                <td>@item.TimeIn</td>
+            </tr>
+        }
+    </tbody>
+</table>

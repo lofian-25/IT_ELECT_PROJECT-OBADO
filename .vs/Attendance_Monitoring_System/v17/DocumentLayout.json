@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\views\\home\\studentdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\views\\home\\studentdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\views\\attendance\\addattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\views\\attendance\\addattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\migrations\\20251009031741_createattedancetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\migrations\\20251009031741_createattedancetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|c:\\users\\administrator\\source\\repos\\attendance_monitoring_system\\attendance_monitoring_system\\attendance_monitoring_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4766AA7-6E59-4D09-85C7-DEE266A7F2A1}|Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj|solutionrelative:attendance_monitoring_system\\attendance_monitoring_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Home\\StudentDashboard.cshtml",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Views\\Home\\StudentDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Home\\StudentDashboard.cshtml",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Views\\Home\\StudentDashboard.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T04:19:11.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T04:08:24.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T02:57:43.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Registration\\Index.cshtml",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Views\\Registration\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Registration\\Index.cshtml",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Views\\Registration\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T03:26:09.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T02:59:11.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddAttendance.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Attendance\\AddAttendance.cshtml",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Views\\Attendance\\AddAttendance.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Views\\Attendance\\AddAttendance.cshtml",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Views\\Attendance\\AddAttendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T03:00:52.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Attendance.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Models\\Attendance.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Attendance.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Models\\Attendance.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:50:51.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Subject.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:49:51.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Student.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:49:03.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Program.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Program.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:41:30.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:54:00.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Models\\Admin.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:48:07.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T03:24:54.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:55:31.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAkwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:56:29.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Attendance_Monitoring_System\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-09T03:31:40.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251009031741_CreateAttedanceTable.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Migrations\\20251009031741_CreateAttedanceTable.cs",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Migrations\\20251009031741_CreateAttedanceTable.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Migrations\\20251009031741_CreateAttedanceTable.cs",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Migrations\\20251009031741_CreateAttedanceTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T03:17:41.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\appsettings.json",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\appsettings.json",
+              "RelativeToolTip": "Attendance_Monitoring_System\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T02:45:52.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Attendance_Monitoring_System",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj",
+              "RelativeDocumentMoniker": "Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Attendance_Monitoring_System\\Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj",
+              "RelativeToolTip": "Attendance_Monitoring_System\\Attendance_Monitoring_System.csproj",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-09T02:51:49.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

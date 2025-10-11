@@ -1,0 +1,65 @@
+﻿@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="container mt-5">
+    <div class="card shadow p-4 mx-auto" style="max-width:500px;">
+        <h3 class="text-center mb-3 text-primary">Registration</h3>
+
+        <form method="post">
+            <div class="mb-3">
+                <label>Select Role</label>
+                <select name="role" class="form-select" required>
+                    <option value="">-- Select --</option>
+                    <option value="Admin">Admin / Teacher</option>
+                    <option value="Student">Student</option>
+                </select>
+            </div>
+
+            <div id="adminFields">
+                <h5>Admin Info</h5>
+                <label>Username:</label>
+                <input type="text" name="username" class="form-control mb-2" />
+                <label>Password:</label>
+                <input type="password" name="password" class="form-control" />
+            </div>
+
+            <div id="studentFields">
+                <h5>Student Info</h5>
+                <label>Student Name:</label>
+                <input type="text" name="studentName" class="form-control mb-2" />
+                <label>Student Number:</label>
+                <input type="text" name="studentNo" class="form-control" />
+            </div>
+
+            <button type="submit" class="btn btn-success w-100 mt-3">Register</button>
+        </form>
+
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert alert-success mt-3">@ViewBag.Message</div>
+        }
+    </div>
+</div>
+
+<script>
+    const roleSelect = document.querySelector('select[name="role"]');
+    const adminFields = document.getElementById('adminFields');
+    const studentFields = document.getElementById('studentFields');
+
+    adminFields.style.display = 'none';
+    studentFields.style.display = 'none';
+
+    roleSelect.addEventListener('change', function () {
+        if (this.value === 'Admin') {
+            adminFields.style.display = 'block';
+            studentFields.style.display = 'none';
+        } else if (this.value === 'Student') {
+            adminFields.style.display = 'none';
+            studentFields.style.display = 'block';
+        } else {
+            adminFields.style.display = 'none';
+            studentFields.style.display = 'none';
+        }
+    });
+</script>

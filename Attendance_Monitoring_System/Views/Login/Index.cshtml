@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+<div class="container mt-5">
+    <div class="card shadow p-4 mx-auto" style="max-width:400px;">
+        <h3 class="text-center mb-3 text-primary">Login</h3>
+        <form method="post">
+            <div class="mb-3">
+                <label>Username </label>
+                <input type="text" name="username" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label>Password  </label>
+                <input type="password" name="password" class="form-control" required />
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-danger mt-3">@ViewBag.Error</div>
+        }
+
+        <div class="text-center mt-3">
+            <a asp-controller="Registration" asp-action="Index">Don’t have an account? Register here</a>
+        </div>
+    </div>
+</div>
